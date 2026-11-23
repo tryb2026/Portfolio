@@ -1,0 +1,51 @@
+CS515 Lab 8
+
+
+Name: <Timothy Rybecky>
+uid: <tlr1024>
+Section:
+
+
+mysterySort1 is  Bubble sort
+Your evidence: MysterySort1 is bubble sort because we are first testing for if the array is occupied. then we look at each of
+the cases in this case it would be collection.get(n -1) and collection.set(n-1) then we bubble up the largest items within the set which then we swap with items (k-1), tmp.
+This mystery sort is O(N^2) because it is a stable in place algorithm that has an expected outcome.
+
+mysterySort2 is a heapsort algorithm
+Your evidence: In mysterySort2 we are essentailly building a max heap of data to be sorted within the array in reverse order and then we are getting the end of the heap at the end of the heap we are then looping
+through the heap until the heap is empty. The algorithm is O(N log N) which is our worst case of runtime because of all of the sorting that the algorithm has to go through.
+mysterySort3 is insertion sort algorithm
+Your evidence:
+
+In mysterySort3 We are using a nested for loop in order to follow the insertion algorithm showed inside of our notes for the lecture.
+ you can see by the mysterySort3 method it compares a temporary collection with the given collection and then it goes through the indexes and then chooses which of the collections (temp or original) method to insert into the new collection based on if the index is occupied with another value.
+
+mysterySort4 is a Quicksort algorithm
+Your evidence: This is because we are using a divide in conquer method inside of our nested for loops. the first for loop is checking for a occupied temporary collection whereas the nested for loop is checking for the end of the list. they are then swapping k and then  i and i - 1. This would result in a not stable but in place algorithm that is the on average O(N log N) case
+
+
+
+mysterySort5 is the selection sort algorithm
+Your evidence:
+
+mysterySort5 is the selection sort algorithm due to the fact that it is the only method left that I can choose. The reason that I believe that this method is selection sort is because in selection sort we check between two different items in this case our temporary collection and or current collection then we find the minimum value of the unsorted item after and including the original value then we swap the x with the minimum value and consider the position that it is sorted.
+this method is in place and can be made stable it is of our slow case of O(N^2) time
+
+
+
+
+——————————————————
+How many hours did you take to complete this assignment?
+Part One took me 2 hours
+Part Two took me 6-7 hours to complete
+
+
+How difficult did you find this assignment from a scale of 0-10 where 10 represents the hardest?
+
+6
+
+
+What challenges did you encounter? And how did you address them?
+I kept getting a null pointer exception for insert and erase and find which took me the most amount
+of time to figure out how to solve. in order to solve this i incremented or decremented the size and I added print statements
+to determine if the list traversed or existed. I also ran into a issue where size was not incrementing correctly and turns out I removed something from the starter code that I shouldn't have so I had to redownload the starter code and compare between my code in order to fix it.
