@@ -1,2 +1,1 @@
-# Data-Structures-and-Algorithms-Java
-Data Structures and Algorithms
+Timothy Rybecky's Computer Information Systems Portfolio
