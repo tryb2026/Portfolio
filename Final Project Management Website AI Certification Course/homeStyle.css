@@ -1,0 +1,155 @@
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --heading-color: #38bdf8;
+    --text-color: #e2e8f0;
+    --accent-color: #8b5cf6;
+    --hover-color: #60a5fa;
+}
+
+
+body {
+    color: var(--text-color);
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #111827
+    );
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-hegith: 100vh;
+    min-width: 100vh;
+}
+h1 {
+    color: var(--heading-color);
+    text-align: center;
+    font-size: 2.75rem;
+    font-weight: 600;
+    margin: 1.5rem 0;
+    letter-spacing: 0.5px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+.banner {
+    width : 100%;
+    height : 70vh;
+    overflow : hidden;
+    position : relative;
+    animation : zoomBanner 12s ease-in-out infinite alternate;
+}
+#menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background: color #333;
+    text-align: center;
+    font-size: 50px;
+}
+
+#copyright {
+    margin : 0;
+    padding : 0;
+    background: color #333; 
+    text-align : center;
+}
+
+#menu li {
+    display: inline;
+
+}
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.profile {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* Makes it circular */
+    object-fit: cover;  /* Prevents stretching */
+    
+    border: 4px solid #10283a;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+    display: block;
+    margin: 20px auto;
+}
+#menu a:hover {
+    background-color: #111;
+}
+
+
+#quiz {
+    max-width: 500px;
+    margin: auto; 
+    padding: 20px;
+    background: #fff;
+    border-radius : 5px;
+}
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white; 
+    border : none; 
+    cursor : pointer;
+}
+button:hover {
+    background : #45a049;
+}
+h1 {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.9;
+    text-align: center;
+
+    color: #f5f5f5;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+
+    animation: fadeUp 1s ease-out;
+}
+p {
+   max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.9;
+    text-align: center;
+
+    color: #f5f5f5;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+
+    animation: fadeUp 1s ease-out;
+}
+
+
+
+
